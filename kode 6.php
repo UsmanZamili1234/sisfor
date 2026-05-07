@@ -4,7 +4,7 @@ namespace App\Http\Controllers;
 class HomeController {
     public function index() {
         $data = [
-            'judul' => 'Selamat Datang di Web usman',
+            'judul' => 'Selamat datang oke',
             'status' => 'Aktif'
         ];
         
