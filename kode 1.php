@@ -1,6 +1,6 @@
 <?php
 // Variabel string dan angka
-$nama = "Usman Zamili"; 
+$nama = "debora"; 
 $semester = 6;
 
 // Array untuk menyimpan daftar data
